@@ -1,0 +1,20 @@
+{
+  "name": "py_pnadc",
+  "package": "py-pnadc",
+  "version": "1.0.0",
+  "title": "مكتبة py_pnadc — مكتبة pnadc للغة APL للغة APL",
+  "description": "مكتبة pnadc للغة APL. كلمات عربية للغة APL تلف حزمة pnadc.",
+  "entry": "py_pnadc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-pnadc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_pnadc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_pnadc"
+}
